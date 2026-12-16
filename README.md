@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Al-Monitor Article API](#al-monitor-article-api) | `/v2/almonitor/article` | 1 | Read one Al-Monitor story |
-| [Al-Monitor Search API](#al-monitor-search-api) | `/v2/almonitor/search` | 1 | List Al-Monitor stories from the front page or a keyword. |
+| [Al-Monitor Article API](#al-monitor-article-api) | `/v2/almonitor/article` | 100 | Read one Al-Monitor story |
+| [Al-Monitor Search API](#al-monitor-search-api) | `/v2/almonitor/search` | 100 | List Al-Monitor stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Al-Monitor story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/almonitor/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/almonitor/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -149,7 +149,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Al-Monitor stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/almonitor/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/almonitor/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -303,7 +303,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/almonitor/article` **1**, `/v2/almonitor/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/almonitor/article` **100**, `/v2/almonitor/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Al-Monitor API return?
 
